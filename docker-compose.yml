@@ -1,0 +1,9 @@
+services:
+  fastq:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: fastq-learning
+    volumes:
+      - ./data:/data
+    tty: true

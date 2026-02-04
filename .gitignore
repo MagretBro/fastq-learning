@@ -1,0 +1,24 @@
+# Data directory
+data/
+
+# FASTQ files
+*.fastq
+*.fastq.gz
+
+# Alignments
+*.sam
+*.bam
+*.bam.bai
+
+# References
+*.fa
+*.fasta
+*.fa.*
+*.fasta.*
+
+# QC outputs
+*.html
+*.zip
+
+# Logs
+*.log
